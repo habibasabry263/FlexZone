@@ -1,0 +1,15 @@
+{
+  "name": "flexzone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FlexZone — Backend + Frontend",
+  "scripts": {
+    "dev": "concurrently -n back,front \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "start": "npm run dev",
+    "backend": "npm run dev --prefix backend",
+    "frontend": "npm run dev --prefix frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
